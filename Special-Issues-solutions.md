@@ -45,6 +45,19 @@ After the image is imported as an AMI, follow the instructions for Launching You
 Option - Use Elastic IP
 Go to EC2 console, Press on the Elastic IPs.
 
+And press Allocate elastic Ip addresses. Right-click on that address item, and select Associate elastic Ip address. So now the instance can be chosen to set up it with IP address.
+
+The instance is now binded with a “static” IP address. This can stop/restart at any time without changing our public IP address.
+
+![Screenshot (427)](https://user-images.githubusercontent.com/41795172/109697204-c6e6bb00-7b42-11eb-8a2d-4a832b06911c.png)
+![Screenshot (428)](https://user-images.githubusercontent.com/41795172/109697209-c8b07e80-7b42-11eb-87b9-359dcb365ea2.png)
+![Screenshot (429)](https://user-images.githubusercontent.com/41795172/109697213-c8b07e80-7b42-11eb-8fa6-4d9a3d266fe5.png)
+![Screenshot (430)](https://user-images.githubusercontent.com/41795172/109697215-c9e1ab80-7b42-11eb-9f01-253b3869bf49.png)
+![Screenshot (431)](https://user-images.githubusercontent.com/41795172/109697220-c9e1ab80-7b42-11eb-9257-fc6d4370429c.png)
+![Screenshot (432)](https://user-images.githubusercontent.com/41795172/109697223-ca7a4200-7b42-11eb-91e2-4e8cabaa25fa.png)
+![Screenshot (433)](https://user-images.githubusercontent.com/41795172/109697226-cb12d880-7b42-11eb-8716-b226ca6d4901.png)
+![Screenshot (434)](https://user-images.githubusercontent.com/41795172/109697229-cb12d880-7b42-11eb-96cd-d6a62f384cfa.png)
+
 
 
 
