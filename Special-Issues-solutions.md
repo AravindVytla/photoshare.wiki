@@ -22,7 +22,7 @@ Click launch, after several minutes the image(AMI) will be successfully created.
 
 ![Screenshot (426)](https://user-images.githubusercontent.com/41795172/109660141-5ed1ae00-7b1d-11eb-865f-0b48d4f2b9fc.png)
 
-To configure a replacement EC2 instance press "Launch". This instance can be added to the existing security group. Now we can access this instance through the ssh terminal after a few minutes of setting up the instance. Please log in and verify After several minutes for setting up a new instance. We are free to access that instance through the ssh terminal. Let’s log in and check.
+Press "Launch" to configure a new EC2 case. This instance can be applied to a protection category that already exists. After a few minutes of setting up the case, we can now access it through the ssh terminal. Please log in and double-check. After a few minutes of establishing a new instance. We can use the ssh terminal to connect to that case. Let's log in and take a look.
 
 **sudo service docker start**
 And then, run the rails service directly,
@@ -32,10 +32,12 @@ And let’s check to EC2-IP:3000. Yeah! It’s working! Now, you are free to tur
 
 **Uploading EC2 Instance to S3 bucket**
 
-S3 bucket needs to be created in the same AWS Region the EC2 instance is running.
-"vmimport" IAM role needs to be created with a trust policy trust-policy.json that further allows the VM import service to assume the role.
-"vmimport" IAM policy should now be attached to the IAM role to grant permissions.
-Upload the image to S3 bucket
+The S3 bucket should be generated in the same AWS Region as the EC2 case.
+The "vmimport" IAM position must be generated with the trust-policy trust-policy trust-policy trust-policy trust-policy trust-policy trust-policy trust-policy trust-policy trust-
+json, allowing the VM import service to take over the task.
+To grant permissions, the "vmimport" IAM policy should now be attached to the IAM role.
+Place the picture in an S3 bucket.
+
 Run the AWS CLI command import-image from the client machine
 Run the AWS CLI command describe-import-image-tasks to check the import task status
 After the image is imported as an AMI, follow the instructions for Launching Your Instance from an AMI.
