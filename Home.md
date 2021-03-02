@@ -16,6 +16,7 @@
 
 [Install and running Docker through putty with amazon EC2 instance.](https://github.com/AravindVytla/photoshare/wiki/Install-and-running-Docker-through-putty-with-amazon-EC2-instance.)
 
+[Special Issues solutions](https://github.com/AravindVytla/photoshare/wiki/Special-Issues-solutions)
 
 
 
