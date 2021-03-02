@@ -7,3 +7,5 @@ STEP 1: Choose an Amazon Machine Image (AMI), now find the Ubuntu Server 20.04 L
 STEP 1: 
 STEP 1: 
 STEP 1: 
+STEP 1: 
+STEP 1: 
