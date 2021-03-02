@@ -1,3 +1,5 @@
+[AWS EC2 -Youtube Link](https://www.youtube.com/watch?v=0mx6t-Tm5RM)
+
 **To launch the EC2 instance**
 
 Open the Amazon EC2 console https://console.aws.amazon.com/ec2/.
