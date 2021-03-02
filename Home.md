@@ -1,0 +1,3 @@
+# Deploy a sample Photosite Rails Application to AWS via Docker
+
+In this project, we will create a Ruby on Rails application that implements only a part of a Photo Sharing site specifically only the comments section with data that already entered into a SQL-Lite database.
