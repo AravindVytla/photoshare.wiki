@@ -14,7 +14,7 @@ Once created, click on the bucket name in the list on the left and add the folde
 
 ![images upload ](https://user-images.githubusercontent.com/41795172/109625648-6c267280-7af4-11eb-8d95-2158d3143bdd.png)
 
-****iii) Public access to images
+**iii) Public access to images**
 
 Make all the uploaded folder to the public by clicking on permissions —> Deselect Block all public access and return to overview select folder and then click on Actions and select Make public option. By this, all the images in the folder made public.
 
@@ -24,7 +24,7 @@ Make all the uploaded folder to the public by clicking on permissions —> Desel
 
 ![permission](https://user-images.githubusercontent.com/41795172/109625866-aee84a80-7af4-11eb-8e1c-c778dcd1cfb8.png)
 
-****iv) We can access S3 uploaded images using the object URL as shown below. So we can use these in our project.
+**iv) We can access S3 uploaded images using the object URL as shown below. So we can use these in our project.**
 
 ![object url](https://user-images.githubusercontent.com/41795172/109625868-b0197780-7af4-11eb-97c1-47a2fb1916cc.png)
 
